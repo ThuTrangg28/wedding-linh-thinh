@@ -180,3 +180,72 @@ musicBtn.addEventListener("click", async () => {
     musicBtn.querySelector("span").textContent = "Nhạc: tắt";
   }
 });
+// Hiệu ứng âm thanh
+let audioCtx;
+
+function getAudioContext() {
+  if (!audioCtx) {
+    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  }
+
+  if (audioCtx.state === "suspended") {
+    audioCtx.resume();
+  }
+
+  return audioCtx;
+}
+
+// Tiếng ting khi bốc quẻ
+function playFortuneSound() {
+  const ctx = getAudioContext();
+  const osc = ctx.createOscillator();
+  const gain = ctx.createGain();
+
+  osc.type = "sine";
+  osc.frequency.setValueAtTime(1200, ctx.currentTime);
+
+  gain.gain.setValueAtTime(0.25, ctx.currentTime);
+  gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.6);
+
+  osc.connect(gain);
+  gain.connect(ctx.destination);
+
+  osc.start();
+  osc.stop(ctx.currentTime + 0.6);
+}
+
+// Tiếng pháo giấy
+function playConfettiSound() {
+  const ctx = getAudioContext();
+
+  for (let i = 0; i < 10; i++) {
+    const delay = i * 0.08;
+    const buffer = ctx.createBuffer(1, ctx.sampleRate * 0.15, ctx.sampleRate);
+
+    const data = buffer.getChannelData(0);
+
+    for (let j = 0; j < data.length; j++) {
+      data[j] = (Math.random() * 2 - 1) * Math.pow(1 - j / data.length, 3);
+    }
+
+    const source = ctx.createBufferSource();
+    const gain = ctx.createGain();
+
+    source.buffer = buffer;
+    gain.gain.value = 0.35;
+
+    source.connect(gain);
+    gain.connect(ctx.destination);
+
+    source.start(ctx.currentTime + delay);
+  }
+}
+
+// Gắn âm thanh vào hai nút
+document
+  .getElementById("drawFortune")
+  .addEventListener("click", playFortuneSound);
+
+document
+  .getElementById("celebrate")
+  .addEventListener("click", playConfettiSound);
