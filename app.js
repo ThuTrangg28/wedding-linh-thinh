@@ -160,7 +160,7 @@ $("#celebrate").addEventListener("click", () => {
 });
 const music = $("#backgroundMusic"),
   musicBtn = $("#music");
-music.src = "wedding-music.mp3";
+music.src = "music.mp3";
 music.volume = 0.55;
 musicBtn.hidden = false;
 musicBtn.addEventListener("click", async () => {
