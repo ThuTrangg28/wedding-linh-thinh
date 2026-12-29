@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Một món quà cưới vui nhộn dành cho Nguyễn Diệu Thuỳ Linh và Vũ Đức Thịnh."
+    />
+    <meta name="theme-color" content="#f9edcf" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Thoát Ế Thành Công! — Linh & Thịnh</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="confetti" aria-hidden="true"></canvas>
+    <header class="masthead">
+      <a class="brand" href="#top" aria-label="Về đầu trang"
+        >TỜ BÁO <b>HỶ</b><span>✦</span></a
+      >
+      <div class="topnote">ẤN BẢN ĐẶC BIỆT · CHỈ CÓ MỘT</div>
+      <button
+        id="music"
+        class="music"
+        aria-pressed="false"
+        aria-label="Bật nhạc nền"
+        hidden
+      >
+        ♫ <span>Nhạc: tắt</span>
+      </button>
+    </header>
+    <main id="top">
+      <section class="hero paper">
+        <div class="edition">
+          <span>● TIN NÓNG</span><span>CHUYÊN MỤC: THOÁT Ế</span>
+        </div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">
+              <span class="star">✷</span> CHÚC MỪNG ĐÁM CƯỚI
+              <span class="star">✷</span>
+            </div>
+            <h1>CHÍNH THỨC<br /><em>THOÁT Ế!</em></h1>
+            <p class="names">
+              Nguyễn Diệu Thuỳ Linh <br /><i>&</i> Vũ Đức Thịnh
+            </p>
+            <p class="lede">
+              Hai cá nhân chính thức sáp nhập thành một đội. Từ nay, cuộc sống
+              mở khóa chế độ chơi đôi!
+            </p>
+            <a class="button primary" href="#fortune"
+              >Bốc quẻ tân hôn <span>✦</span></a
+            >
+          </div>
+          <div class="hero-art">
+            <div class="halftone"></div>
+            <div class="art-caption">TIN VUI<br />100%</div>
+            <div class="hero-picture" id="heroPicture">
+              <img src="DUCTHINH01.jpg" />
+            </div>
+            <div class="seal">
+              JUST<br /><strong>MARRIED</strong><br />★ ★ ★
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="ticker" aria-label="Tin vui: Linh và Thịnh">
+        <div>
+          ♥ HAPPY WEDDING! <b>✷</b> LINH & THỊNH <b>✷</b> CÓ ĐÔI CÓ CẶP
+          <b>✷</b> VỀ CHUNG MỘT NHÀ <b>✷</b> HAPPY WEDDING!
+        </div>
+      </div>
+      <section id="fortune" class="section fortune">
+        <div class="section-heading">
+          <span class="kicker">CHUYÊN MỤC MAY MẮN</span>
+          <h2>Bốc quẻ <em>tân hôn</em></h2>
+          <p>Mỗi quẻ là một lời chúc vui dành cho anh chị.</p>
+        </div>
+        <div class="fortune-box">
+          <div class="fortune-art" aria-hidden="true">
+            <span class="fortune-star star-left">✦</span
+            ><span class="fortune-star star-right">✦</span>
+            <div id="fortuneEnvelope" class="fortune-envelope">
+              <span class="envelope-flap"></span
+              ><span class="fortune-seal">HỶ</span
+              ><span class="envelope-label">MAY MẮN</span>
+            </div>
+          </div>
+          <div class="fortune-card" id="fortuneCard" aria-live="polite">
+            <span id="fortuneLabel" class="fortune-label"
+              >CHỌN MỘT QUẺ VUI</span
+            >
+            <h3 id="fortuneTitle">Hôm nay có hỷ!</h3>
+            <p id="fortuneText">
+              Mời anh chị bốc một quẻ để nhận lời chúc ngẫu nhiên.
+            </p>
+          </div>
+          <button id="drawFortune" class="button primary full">
+            Bốc quẻ ngay 🧧
+          </button>
+          <p class="fineprint">
+            Bốc cho vui, quẻ nào cũng là lời chúc tốt lành.
+          </p>
+        </div>
+      </section>
+      <section class="section personal" id="personal-letter">
+        <div class="section-heading">
+          <span class="kicker">GÓC RIÊNG DÀNH CHO ANH CHỊ</span>
+          <h2>Một lá <em>tâm thư</em></h2>
+          <p>Đôi lời dành riêng cho anh Thịnh và chị Linh.</p>
+        </div>
+        <details class="personal-envelope">
+          <summary>
+            <div class="mail-art" aria-hidden="true">
+              <div class="mail-fold"></div>
+              <span class="wax-seal">♥</span>
+            </div>
+            <div class="mail-summary">
+              <span>Gửi anh Thịnh &amp; chị Linh</span
+              ><strong>Mở tâm thư</strong>
+            </div>
+            <span class="mail-plus" aria-hidden="true">+</span>
+          </summary>
+          <div class="personal-paper">
+            <p class="personal-greeting">Gửi anh Thịnh và chị Linh,</p>
+            <!-- Nội dung tâm thư sẽ được thay thế khi người gửi cung cấp lời nhắn. -->
+            <p id="personalMessage" class="personal-placeholder">
+              Hello anh chị, khi anh chị đọc được những dòng này, thì chắc hẳn
+              là anh chị đã/đang rất bận rộn với việc chuẩn bị cho ngày trọng
+              đại của mình. Thật lòng mà nói, em nghĩ em là người có vẻ ít nhắn
+              tin với chị nhất, nhưng dần dần, qua những bữa ăn, buổi karaoke,
+              buổi chơi và nói chuyện, em cảm thấy mình thân thiết với nhau hơn.
+              Chị đối xử với chúng em rất tốt, những gì chị làm cho chúng em, em
+              thật sự rất appreciate. Em thực sự rất vui khi được có thêm một
+              người chị ở Lahti, và được làm em gái của chị hihi. Em rất vui khi
+              biết được tin mừng là chị đã có bồ và bây giờ là chuẩn bị cưới. Em
+              không biết diễn tả cảm xúc của mình như nào, nhưng em thật sự rất
+              vui và hạnh phúc cho chị. Khi lần đầu gặp anh Thịnh, em cũng cảm
+              nhận đc tình cảm của anh dành cho chị qua từng cử chỉ và lời nói
+              qá dth. Kiểu rất nuông chiều 7 phần bất lực 3 phần cũng thế =)))).
+              Em rất vui khi 2 người đã về chung 1 nhà. Kết bài em để phần dưới
+              nhé hihi.
+            </p>
+            <div class="personal-signature">Thương mến,</div>
+          </div>
+        </details>
+      </section>
+      <section class="section gift" id="gift">
+        <div class="gift-ticket">
+          <div class="section-heading">
+            <span class="kicker">PHẦN QUÀ DÀNH RIÊNG CHO HAI BẠN</span>
+            <h2>Tiền mừng <em>cực khủng!</em></h2>
+          </div>
+          <div id="giftGraphic" class="gift-graphic" aria-hidden="true">🎁</div>
+          <div id="giftAmount" class="amount">1.000.000.000₫</div>
+          <p id="giftText" aria-live="polite">Tiền tưoi thóc thật</p>
+          <button id="giftBtn" class="button primary full">
+            Nhận ngay 1 tỷ 💸
+          </button>
+          <button id="giftReset" class="text-btn" hidden>Z hoi</button>
+        </div>
+      </section>
+      <section id="wish" class="section wish">
+        <div class="letter">
+          <div class="letter-stamp">GỬI<br />LINH <span>♥</span> THỊNH</div>
+          <span class="kicker">NÃY GIỜ ĐÙA ĐỦ RỒI</span>
+          <h2>Chúc anh chị<br /><em>trăm năm hạnh phúc!</em></h2>
+          <p>
+            Chúc Linh và Thịnh thật nhiều niềm vui trong chương mới của cuộc
+            đời. Mong rằng dù cuộc sống có bận rộn hay đôi lúc khó khăn, hai bạn
+            vẫn luôn là người khiến đối phương cảm thấy bình yên.
+          </p>
+          <p>
+            Chúc nhà lúc nào cũng có tiếng cười, ví lúc nào cũng có tiền, đồ ăn
+            lúc nào cũng ngon và tình yêu luôn đầy ắp!
+          </p>
+          <p>
+            Hãy cùng nhau viết nên một cuộc hôn nhân thật đẹp theo cách riêng
+            của hai bạn nhé.
+          </p>
+          <p class="signature">
+            Thương mến,<br /><strong>Một người bạn ♥</strong>
+          </p>
+          <button id="celebrate" class="button primary full">
+            Bắn pháo giấy chúc mừng! 🎉
+          </button>
+          <p
+            id="celebrationMessage"
+            class="celebration-message"
+            role="status"
+          ></p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>TỜ BÁO <b>HỶ</b> ✦</span>
+      <p>Dành riêng cho Nguyễn Diệu Thuỳ Linh & Vũ Đức Thịnh.</p>
+      <a href="#top">Về đầu trang ↑</a>
+    </footer>
+    <audio id="backgroundMusic" preload="none" loop></audio>
+    <script src="app.js"></script>
+  </body>
+</html>

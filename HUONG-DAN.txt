@@ -1,0 +1,15 @@
+THOÁT Ế THÀNH CÔNG! — LINH & THỊNH
+
+1. Giải nén toàn bộ file ZIP vào chung một thư mục.
+2. Mở index.html bằng trình duyệt Chrome, Firefox, Edge hoặc Safari.
+   Website chạy trực tiếp, không cần cài đặt hay máy chủ.
+3. Để điền tâm thư:
+   - Mở index.html bằng VS Code, Notepad hoặc một trình soạn thảo văn bản.
+   - Tìm id="personalMessage" và sửa dòng "Nội dung tâm thư sẽ được bổ sung sau."
+   - Nếu cần, sửa dòng "Thương mến," trong personal-signature để thêm chữ ký.
+   - Muốn xuống dòng, có thể tách nội dung thành nhiều thẻ <p>...</p>.
+   - Lưu file ở định dạng UTF-8 và tải lại trang.
+4. Muốn gửi bản chỉnh sửa qua đường link, cần triển khai toàn bộ thư mục lên dịch vụ lưu trữ web tĩnh. Bản ZIP này không tự cập nhật website online đang có.
+5. Không xóa hay đổi tên các tệp style.css, app.js, wedding.webp và wedding-music.mp3 trừ khi cập nhật đường dẫn trong mã.
+
+Chúc anh Thịnh và chị Linh trăm năm hạnh phúc!
